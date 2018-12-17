@@ -1,1 +1,1 @@
-Ruvlol's test page. 
+Welcome to the grafana-dash-gen wiki!
